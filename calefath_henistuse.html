@@ -1,0 +1,132 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>calefath_henistuse - Alat Tulis Sekolah</title>
+
+    <link rel="stylesheet" href="calefath_henistuse.css">
+</head>
+
+<body>
+    
+    <header id="beranda" class="header">
+
+        <img
+            src="gambar/logo tokoku.png"
+            alt="Logo tokoku"
+            class="logo"
+        >
+
+        <div class="header-text">
+            <h1>calefath_henistuse</h1>
+            <p>Informasi Alat Tulis Sekolah</p>
+        </div>
+
+    </header>
+
+    <nav>
+        <a href="#beranda">Beranda</a>
+        <a href="#produk">Produk</a>
+        <a href="#penghitung">Penghitung</a>
+    </nav>
+
+    <main>
+
+        <section class="hero">
+            <h2>Temukan Alat Tulis Favoritmu!</h2>
+            <p>
+                Kenali berbagai alat tulis yang sering digunakan dalam kegiatan belajar
+            </p>
+        </section>
+
+        <section id="produk">
+
+            <h2>Daftar Alat Tulis</h2>
+
+            <input
+                type="text"
+                id="searchInput"
+                placeholder="Cari nama alat tulis..."
+            >
+
+            <div class="filter">
+                <button data-category="Semua">Semua</button>
+                <button data-category="Alat Tulis">Alat Tulis</button>
+                <button data-category="Perlengkapan Gambar">Perlengkapan gambar</button>
+            </div>
+
+            <div id="productList" class="product-list">
+            </div>
+        </section>
+
+        <section id="penghitung" class="counter-section">
+
+            <h2>Penghitung Angka</h2>
+            <p>Latihan operasi aritmatika sederhana.</p>
+
+            <div class="counter">
+                <button id="minusBtn">-</button>
+
+                <span id="counterValue">0</span>
+
+                <button id="plusBtn">+</button>
+            </div>
+
+        </section>
+
+        <section class="info">
+            <h2>Informasi Kategori</h2>
+
+            <table>
+                <tr>
+                    <th>Kategori</th>
+                    <th>Contoh</th>
+                </tr>
+
+                <tr>
+                    <td rowspan="2">Alat Tulis</td>
+                    <td>Pulpen</td>
+                </tr>
+
+                <tr>
+                    <td>Pensil</td>
+                </tr>
+
+                <tr>
+                    <td>Perlengkapan Gambar</td>
+                    <td>Buku Gambar</td>
+                </tr>
+            </table>
+        </section>
+
+        <aside>
+            <h3>Tips Belajar</h3>
+            <p>
+                Siapkan alat tulis sebelum memulai kegiatan belajar agar lebih teratur.
+            </p>
+        </aside>
+
+    </main>
+
+    <section class="gallery">
+        <h2>Galeri Alat Tulis</h2>
+        <p>Berbagai perlengkapan untuk mendukung kegiatan belajar.</p>
+
+        <div class="gallery-container">
+            <img
+                src="gambar/Gambar Alat Tulis.jpg"
+                alt="kumpulan alat tulis sekolah"
+                class="gallery-image"
+            >
+        </div>
+    </section>
+
+    <footer>
+        <p>@ 2026 StationeryKu</p>
+        <p>Website Informasi Alat Tulis Sekolah</p>
+    </footer>
+
+    <script src="calefath_henistuse.js"></script>
+</body>
+</html>
